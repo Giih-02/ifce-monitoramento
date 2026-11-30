@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Monitoramento de Energia IFCE Pecém",
+  "short_name": "Energia IFCE",
+  "description": "Dashboard demonstrativo de consumo de energia do laboratório-piloto de Mecatrônica/Automação do IFCE Campus Pecém.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c1415",
+  "theme_color": "#101b1b",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
