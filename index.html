@@ -103,10 +103,17 @@ footer{margin-top:40px;color:var(--mut);font-size:.85rem}
 
 <h2>Aterramento e SPDA</h2>
 <div class="card"><p class="mut">Projeto da malha de aterramento (interligação de malhas dos blocos):</p>
-<ul><li>Todas as estruturas metálicas da usina devem ser conectadas à malha de aterramento.</li><li>Cabo de cobre nu de 50 mm² para as malhas e a interligação ao SPDA.</li><li>Juntas e derivações feitas com solda exotérmica.</li><li>Manter no mínimo 30 cm entre a estrutura metálica da usina e o SPDA.</li></ul>
-<img src="planta-aterramento.jpg" alt="Planta da malha de aterramento" loading="lazy" style="width:100%;border-radius:10px;margin-top:12px"></div>
+<ul><li>Todas as estruturas metálicas da usina devem ser conectadas à malha de aterramento.</li><li>Malha com quadrículas de 2,0 m × 2,0 m, em cabo de cobre nu de 50 mm², inclusive a interligação ao BEP.</li><li>Interligação entre os blocos em cabo de cobre nu de 16 mm².</li><li>Todas as junções e derivações por solda exotérmica, com hastes de aterramento de 5/8".</li><li>Manter no mínimo 30 cm entre a estrutura metálica da usina e o SPDA.</li></ul>
+<a href="planta-aterramento.jpg" target="_blank" rel="noopener"><img src="planta-aterramento.jpg" alt="Projeto da malha de aterramento: interligação de malhas, malha de aterramento e detalhes" loading="lazy" style="width:100%;border-radius:10px;margin-top:12px;background:#fff"></a>
+<p class="mut" style="margin-top:6px">Toque na imagem para ampliar.</p></div>
 
-<footer>Fontes: dimensionamento Ilumisol (Bloco D, Bloco E e Carport), datasheet Risen RSM156-6-430M-455M e projeto de malha de aterramento.</footer>
+<h2>Diagramas elétricos</h2>
+<div class="card"><p class="mut">Distribuição de strings, diagramas unifilares e multifilares dos inversores:</p>
+<ul><li>Cada string de 17 módulos Risen 450 Wp chega ao inversor por cabo solar de 6 mm² (1,8 kVcc).</li><li>Proteção CC: fusível FV de 20 A por string, DPS CC 1000 VDC (20–40 kA) e string box SB12B 9E/9S.</li><li>Proteção CA: disjuntor de 100 A e DPS CA 275 V, 40 kA, ligados ao BEP e à malha de aterramento.</li><li>Os inversores 1, 2, 3, 5 e 6 seguem um unifilar; o inversor 4, outro (strings de 11 módulos no MPPT C).</li></ul>
+<a href="diagramas-eletricos.jpg" target="_blank" rel="noopener"><img src="diagramas-eletricos.jpg" alt="Distribuição de strings, diagramas unifilares e multifilares" loading="lazy" style="width:100%;border-radius:10px;margin-top:12px;background:#fff"></a>
+<p class="mut" style="margin-top:6px">Toque na imagem para ampliar.</p></div>
+
+<footer>Fontes: dimensionamento Ilumisol (Bloco D, Bloco E e Carport), datasheet Risen RSM156-6-430M-455M e projeto de malha de aterramento e projeto elétrico da usina (distribuição de strings e diagramas).</footer>
 </main>
 <script>
 const SITES={D:{n:'Bloco D',kwp:137.7,mod:306,inv:'Inversores 1 e 2 · SOFAR 60000TL',seed:1.1},E:{n:'Bloco E',kwp:124.65,mod:277,inv:'Inversores 3 e 4 · SOFAR 60000TL',seed:2.3},C:{n:'Carport',kwp:6.75,mod:15,inv:'SOFAR 5KTLM-G2 · planta didática',seed:0.4}};
